@@ -21,6 +21,7 @@ The goal is to make agent-driven workflows more controlled, explainable, and aud
 
 ## Contents
 
+- [Product preview](#product-preview)
 - [Why Abhed?](#why-abhed)
 - [Core capabilities](#core-capabilities)
 - [How it works](#how-it-works)
@@ -35,6 +36,19 @@ The goal is to make agent-driven workflows more controlled, explainable, and aud
 - [Current limitations](#current-limitations)
 - [Project documentation](#project-documentation)
 - [License](#license)
+
+---
+
+## Product preview
+
+The screenshots below show the Fleet monitor and the live governance demo. The demo organizations and records are fictional; their connected services use simulated adapters.
+
+| Fleet monitor | Live governance demo |
+|:---:|:---:|
+| [![Abhed Fleet dashboard showing governed demo companies, agents, and policy outcomes](preview/Fleet.png)](https://abhed.vercel.app/fleet) | [![Abhed live demo showing approval, attack prevention, and incident response scenarios](preview/LiveDemo.png)](https://abhed.vercel.app/demo) |
+| Monitor connected companies, agent activity, approvals, and policy outcomes. | Explore human approvals, blocked attacks, and auditable decisions. |
+
+[Open the live application](https://abhed.vercel.app) · [Launch the live demo](https://abhed.vercel.app/demo) · [View the integration guide](#integration-options)
 
 ---
 
